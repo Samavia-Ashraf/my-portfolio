@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Web Developer</title>
+
+    <meta name="description"
+          content="My personal portfolio website showcasing my skills and projects.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                My<span>Portfolio.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Let's Talk ↗</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+
+                <div class="hero-content reveal">
+
+                    <p class="eyebrow">
+                        <span class="status-dot"></span>
+                        AVAILABLE FOR OPPORTUNITIES
+                    </p>
+
+                    <h1>
+                        Hi, I'm <span class="gradient-text"> Samavia /Ashraf>
+                    </h1>
+
+                    <h2>
+                        I'm a <span id="typing-text">Web Developer</span>
+                        <span class="cursor">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        I create modern, responsive and beautiful websites.
+                        I enjoy learning new technologies and turning ideas
+                        into real digital experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work ↗
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">GitHub ↗</a>
+
+                        <a href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">LinkedIn ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="profile-card">
+
+                        <div class="card-top">
+                            <span class="card-dot"></span>
+                            <span class="card-dot"></span>
+                            <span class="card-dot"></span>
+                            <span class="card-label">developer.js</span>
+                        </div>
+
+                        <div class="code-window">
+                            <p><span class="code-purple">const</span>
+                                developer = {</p>
+
+                            <p class="indent">
+                                name: <span class="code-green">
+                                " Samavia Ashraf"</span>,
+                            </p>
+
+                            <p class="indent">
+                                role: <span class="code-green">
+                                "Web Developer"</span>,
+                            </p>
+
+                            <p class="indent">
+                                passion: <span class="code-green">
+                                "Creating websites"</span>,
+                            </p>
+
+                            <p class="indent">
+                                learning: <span class="code-green">
+                                "Every day"</span>
+                            </p>
+
+                            <p>};</p>
+
+                            <p class="code-comment">
+                                // Turning ideas into reality ✨
+                            </p>
+                        </div>
+
+                        <div class="floating-tag tag-one">
+                            <span class="tag-icon">✦</span> Creative Design
+                        </div>
+
+                        <div class="floating-tag tag-two">
+                            <span class="tag-icon">⌘</span> Clean Code
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">GET TO KNOW ME</p>
+                    <h2>About <span class="gradient-text">Me</span></h2>
+                    <p>A little introduction about who I am.</p>
+                </div>
+
+                <div class="about-card reveal">
+                    <div class="about-symbol">{"</>"}</div>
+
+                    <div>
+                        <h3>I'm a passionate learner and developer.</h3>
+
+                        <p>
+                            Hello! I'm Samavia Ashraf. I'm interested in web
+                            development, creative design and technology.
+                            I enjoy building websites that look good and
+                            work smoothly on different devices.
+                        </p>
+
+                        <p>
+                            My goal is to improve my skills, build useful
+                            projects and grow as a professional developer.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            Let's connect <span>↗</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">WHAT I WORK WITH</p>
+                    <h2>My <span class="gradient-text">Skills</span></h2>
+                    <p>Technologies I use and continue to learn.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card reveal">
+                        <span class="skill-icon html-icon">5</span>
+                        <h3>HTML5</h3>
+                        <p>Webpage structure</p>
+                        <div class="skill-track">
+                            <span style="--level: 85%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <span class="skill-icon css-icon">3</span>
+                        <h3>CSS3</h3>
+                        <p>Styling and layouts</p>
+                        <div class="skill-track">
+                            <span style="--level: 75%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <span class="skill-icon js-icon">JS</span>
+                        <h3>JavaScript</h3>
+                        <p>Interactive websites</p>
+                        <div class="skill-track">
+                            <span style="--level: 60%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <span class="skill-icon responsive-icon">↗</span>
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-friendly layouts</p>
+                        <div class="skill-track">
+                            <span style="--level: 75%"></span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="skills-note">
+                    Note: Change the skill levels to match your actual abilities.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">MY RECENT WORK</p>
+                    <h2>Featured <span class="gradient-text">Projects</span></h2>
+                    <p>A selection of projects I have worked on.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card reveal">
+                        <div class="project-preview preview-one">
+                            <span class="preview-label">01 / WEB DESIGN</span>
+                            <div class="preview-art">
+                                <div class="mini-window">
+                                    <span></span><span></span><span></span>
+                                    <div class="mini-line"></div>
+                                    <div class="mini-block"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-type">PERSONAL WEBSITE</p>
+                            <h3>Portfolio Website</h3>
+                            <p>
+                                A modern personal website to showcase skills,
+                                projects and contact information.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="#contact" class="text-link">
+                                View Project <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-preview preview-two">
+                            <span class="preview-label">02 / UI DESIGN</span>
+                            <div class="dashboard-art">
+                                <div class="dash-sidebar"></div>
+                                <div class="dash-content">
+                                    <div></div><div></div><div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-type">WEB APPLICATION</p>
+                            <h3>Dashboard UI</h3>
+                            <p>
+                                A sample dashboard layout with clean cards,
+                                organized content and a modern interface.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span>
+                                <span>UI Design</span>
+                            </div>
+                            <a href="#contact" class="text-link">
+                                View Project <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-preview preview-three">
+                            <span class="preview-label">03 / INTERACTIVE</span>
+                            <div class="weather-art">
+                                <span class="weather-sun">☀</span>
+                                <strong>25°</strong>
+                                <span>Sample Weather UI</span>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-type">JAVASCRIPT PROJECT</p>
+                            <h3>Weather App UI</h3>
+                            <p>
+                                A sample weather interface concept with
+                                a simple, user-friendly design.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="#contact" class="text-link">
+                                View Project <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">LET'S WORK TOGETHER</p>
+                    <h2>Get In <span class="gradient-text">Touch</span></h2>
+                    <p>Have an idea or opportunity? Send me a message.</p>
+                </div>
+
+                <div class="contact-card reveal">
+
+                    <div class="contact-info">
+                        <h3>Let's create something great.</h3>
+                        <p>
+                            Feel free to contact me for collaboration,
+                            projects or professional opportunities.
+                        </p>
+
+                        <div class="contact-detail">
+                            <span>✉</span>
+                            <div>
+                                <small>Email</small>
+                                <p>samaviaashraf3736@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <span>⌘</span>
+                            <div>
+                                <small>GitHub</small>
+                                <p>github.com/yourusername</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" class="contact-form">
+
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name" required>
+
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email" required>
+
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message ↗
+                        </button>
+
+                        <p id="form-status" class="form-status"
+                           aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">My<span>Portfolio.</span></a>
+            <p>Designed and built with care.</p>
+            <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top"
+            aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
